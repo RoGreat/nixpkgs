@@ -14378,6 +14378,8 @@ self: super: with self; {
 
   prison = callPackage ../development/python-modules/prison { };
 
+  privatebin = callPackage ../development/python-modules/privatebin { };
+
   probatio = callPackage ../development/python-modules/probatio { };
 
   probed = callPackage ../development/python-modules/probed { };
