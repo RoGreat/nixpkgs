@@ -14,7 +14,11 @@ appimageTools.wrapType2 (finalAttrs: {
     hash = "sha256-po0Vb6HXmJfPB7XHhxd1vCdXy262YpRY4BwpwLObBrI=";
   };
 
-  extraPkgs = pkgs: [ pkgs.icu ];
+  extraPkgs =
+    pkgs: with pkgs; [
+      icu
+      procps
+    ];
 
   nativeBuildInputs = [ makeWrapper ];
 
